@@ -8,3 +8,4 @@
 /settings.json
 /activate.ps1
 /activate.sh
+/*.egg-info
